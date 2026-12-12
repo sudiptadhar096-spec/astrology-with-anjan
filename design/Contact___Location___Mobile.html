@@ -1,0 +1,335 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Location — Astrology with Anjan (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87f8a7b2842172e0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#9B2F00',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2410C',
+        'on-primary-container': '#FFECE7',
+        'secondary': '#8A5112',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFB46E',
+        'on-secondary-container': '#794303',
+        'tertiary': '#0051AF',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#0069DE',
+        'on-tertiary-container': '#ECF0FF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FBF9F5',
+        'on-background': '#1B1C1A',
+        'surface': '#FBF9F5',
+        'surface-dim': '#DBDAD6',
+        'surface-bright': '#FBF9F5',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F5F3EF',
+        'surface-container': '#EFEEEA',
+        'surface-container-high': '#EAE8E4',
+        'surface-container-highest': '#E4E2DE',
+        'on-surface': '#1B1C1A',
+        'surface-variant': '#FFDBD0',
+        'on-surface-variant': '#59413A',
+        'outline': '#8D7168',
+        'outline-variant': '#E1BFB5',
+        'inverse-surface': '#30312E',
+        'inverse-on-surface': '#F2F0ED',
+        'inverse-primary': '#FFB59D',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Lora"', 'sans-serif'],
+        'headline': ['"Lora"', 'sans-serif'],
+        'title': ['"Work Sans"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&amp;family=Work+Sans:wght@400;500;600&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-reveal { animation: fadeSlideUp 550ms cubic-bezier(0.2, 0, 0, 1) both; }
+    .hero-delay-1 { animation-delay: 80ms; }
+    .hero-delay-2 { animation-delay: 160ms; }
+    .hero-delay-3 { animation-delay: 240ms; }
+    html.motion-ready [data-reveal] {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 500ms cubic-bezier(0.2, 0, 0, 1), transform 500ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    html.motion-ready [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-reveal { animation: none; }
+      html.motion-ready [data-reveal] { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Mobile Header (matches sibling mobile shell verbatim) -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+    <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <a href="../home-mobile/AstrologyWithAnjanMobile.html#top" class="flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">wb_sunny</span>
+        <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Astrology with Anjan</span>
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="https://wa.me/918910444987" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-primary text-on-primary">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Book</span>
+        </a>
+        <!-- COMPONENT: button-icon -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container-lowest text-on-surface transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+          <span class="material-symbols-outlined text-title-lg">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Mobile Drawer -->
+    <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden border-t border-outline-variant bg-surface-container-low px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="../home-mobile/AstrologyWithAnjanMobile.html#lineage" class="font-label text-label-lg text-on-surface py-gutter-xs">Credentials &amp; Lineage</a>
+      <a href="../home-mobile/AstrologyWithAnjanMobile.html#remedies" class="font-label text-label-lg text-on-surface py-gutter-xs">Kabach, Bracelets &amp; Gems</a>
+      <a href="../home-mobile/AstrologyWithAnjanMobile.html#youtube" class="font-label text-label-lg text-on-surface py-gutter-xs">YouTube Readings</a>
+      <a href="#top" aria-current="page" class="font-label text-label-lg text-primary py-gutter-xs">Chinsurah &amp; Hind Motor</a>
+    </nav>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- Page Header -->
+    <section class="px-gutter-md pt-gutter-xl pb-gutter-lg flex flex-col gap-gutter-md hero-reveal">
+      <div class="flex flex-wrap items-center gap-gutter-xs">
+        <!-- COMPONENT: badge-status -->
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-secondary">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Chinsurah</span>
+        </span>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-secondary">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Hind Motor</span>
+        </span>
+      </div>
+
+      <!-- COMPONENT: typography-display -->
+      <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Chambers &amp; Direct Contact</h1>
+
+      <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Visit Anjan in person at Chinsurah or Hind Motor, or connect on WhatsApp and phone for Kundali readings and remedies.</p>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <!-- COMPONENT: button-with-icon -->
+        <a href="https://wa.me/918910444987" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">WhatsApp +91 89104 44987</span>
+        </a>
+        <a href="tel:+918910444987" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-surface-container-lowest text-on-surface border border-outline-variant transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">call</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Call +91 89104 44987</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Chambers Section -->
+    <section class="bg-surface-container-low border-y border-outline-variant px-gutter-md py-gutter-xl flex flex-col gap-gutter-md" data-reveal>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">In-Person Locations</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Hooghly Chambers</h2>
+      </div>
+
+      <!-- Chinsurah Chamber -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Chamber I</span>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Chinsurah Chamber</h3>
+          </div>
+          <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">location_on</span>
+        </header>
+        <div class="flex flex-col gap-gutter-xs">
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Chinsurah, Hooghly (near Chinsurah Station).</p>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Tue, Thu &amp; Sat • <span class="font-mono text-mono-md text-on-surface tabular-nums">10:00 AM – 1:30 PM</span></p>
+        </div>
+        <footer class="pt-gutter-sm border-t border-outline-variant">
+          <a href="https://wa.me/918910444987?text=Namaskar%20Anjan%20Ji%2C%20I%20would%20like%20to%20book%20Chinsurah%20Chamber." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary">
+            <span data-design-text-token="label-lg">Book Chinsurah Visit</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </footer>
+      </article>
+
+      <!-- Hind Motor Chamber -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Chamber II</span>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Hind Motor Chamber</h3>
+          </div>
+          <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">location_on</span>
+        </header>
+        <div class="flex flex-col gap-gutter-xs">
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Hind Motor, Hooghly (near Hind Motor Station).</p>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Wed, Fri &amp; Sun • <span class="font-mono text-mono-md text-on-surface tabular-nums">10:30 AM – 2:00 PM</span></p>
+        </div>
+        <footer class="pt-gutter-sm border-t border-outline-variant">
+          <a href="https://wa.me/918910444987?text=Namaskar%20Anjan%20Ji%2C%20I%20would%20like%20to%20book%20Hind%20Motor%20Chamber." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary">
+            <span data-design-text-token="label-lg">Book Hind Motor Visit</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </footer>
+      </article>
+    </section>
+
+    <!-- Mobile Consultation Request Form -->
+    <section class="px-gutter-md py-gutter-xl flex flex-col gap-gutter-md" data-reveal>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">Appointment</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Send Inquiry</h2>
+      </div>
+
+      <form id="mobile-contact-form" class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-name" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Your Name</label>
+          <input id="m-name" type="text" required placeholder="e.g. Anirban Mukherjee" class="w-full rounded border border-outline-variant bg-surface px-gutter-md py-gutter-sm font-body text-body-md text-on-surface">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-chamber" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Preferred Location</label>
+          <select id="m-chamber" class="w-full rounded border border-outline-variant bg-surface px-gutter-md py-gutter-sm font-body text-body-md text-on-surface">
+            <option value="Chinsurah Chamber">Chinsurah Chamber</option>
+            <option value="Hind Motor Chamber">Hind Motor Chamber</option>
+            <option value="Phone / WhatsApp">Phone / WhatsApp Consultation</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="m-topic" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Purpose</label>
+          <select id="m-topic" class="w-full rounded border border-outline-variant bg-surface px-gutter-md py-gutter-sm font-body text-body-md text-on-surface">
+            <option value="Janma Kundali Consultation">Janma Kundali Consultation</option>
+            <option value="Siddha Kabach">Siddha Kabach</option>
+            <option value="Spiritual Bracelet">Spiritual Bracelet</option>
+            <option value="Certified Gems">Certified Gems</option>
+          </select>
+        </div>
+
+        <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Send via WhatsApp</span>
+        </button>
+        <p id="m-status" class="hidden font-body text-body-md text-secondary" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer (matches sibling mobile shell verbatim) -->
+  <footer class="bg-surface-container-low border-t border-outline-variant px-gutter-md py-gutter-lg flex flex-col gap-gutter-xs">
+    <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Astrology with Anjan</span>
+    <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Jyotish Ratna • Jyotirvid • B.Sc (Calcutta University) • Chinsurah &amp; Hind Motor</p>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-toggle');
+      var nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isHidden = nav.classList.contains('hidden');
+          nav.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+      }
+
+      var form = document.getElementById('mobile-contact-form');
+      var status = document.getElementById('m-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('m-name').value.trim();
+          var chamber = document.getElementById('m-chamber').value;
+          var topic = document.getElementById('m-topic').value;
+          var msg = 'Namaskar Anjan Ji, I am ' + name + '. Purpose: ' + topic + ' (' + chamber + ').';
+          status.textContent = 'Prepared WhatsApp message for ' + name + '. Opening +91 89104 44987.';
+          status.classList.remove('hidden');
+          window.open('https://wa.me/918910444987?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+        });
+      }
+      var revealEls = document.querySelectorAll('[data-reveal]');
+      if (revealEls.length && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('motion-ready');
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -16px 0px' });
+        revealEls.forEach(function (el) { observer.observe(el); });
+      }
+    })();
+  </script>
+
+
+</body></html>

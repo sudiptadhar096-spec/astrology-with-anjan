@@ -1,0 +1,377 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astrology with Anjan — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="87f8a7b2842172e0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#9B2F00',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2410C',
+        'on-primary-container': '#FFECE7',
+        'secondary': '#8A5112',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFB46E',
+        'on-secondary-container': '#794303',
+        'tertiary': '#0051AF',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#0069DE',
+        'on-tertiary-container': '#ECF0FF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FBF9F5',
+        'on-background': '#1B1C1A',
+        'surface': '#FBF9F5',
+        'surface-dim': '#DBDAD6',
+        'surface-bright': '#FBF9F5',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F5F3EF',
+        'surface-container': '#EFEEEA',
+        'surface-container-high': '#EAE8E4',
+        'surface-container-highest': '#E4E2DE',
+        'on-surface': '#1B1C1A',
+        'surface-variant': '#FFDBD0',
+        'on-surface-variant': '#59413A',
+        'outline': '#8D7168',
+        'outline-variant': '#E1BFB5',
+        'inverse-surface': '#30312E',
+        'inverse-on-surface': '#F2F0ED',
+        'inverse-primary': '#FFB59D',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Lora"', 'sans-serif'],
+        'headline': ['"Lora"', 'sans-serif'],
+        'title': ['"Work Sans"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+        'mono': ['"Roboto Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&amp;family=Work+Sans:wght@400;500;600&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-reveal { animation: fadeSlideUp 550ms cubic-bezier(0.2, 0, 0, 1) both; }
+    .hero-delay-1 { animation-delay: 80ms; }
+    .hero-delay-2 { animation-delay: 160ms; }
+    .hero-delay-3 { animation-delay: 240ms; }
+    html.motion-ready [data-reveal] {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 500ms cubic-bezier(0.2, 0, 0, 1), transform 500ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    html.motion-ready [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-reveal { animation: none; }
+      html.motion-ready [data-reveal] { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Mobile Header -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+    <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <a href="#top" class="flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">wb_sunny</span>
+        <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Astrology with Anjan</span>
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="https://wa.me/918910444987" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-primary text-on-primary">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Book</span>
+        </a>
+        <!-- COMPONENT: button-icon -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container-lowest text-on-surface transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+          <span class="material-symbols-outlined text-title-lg">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Mobile Drawer -->
+    <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden border-t border-outline-variant bg-surface-container-low px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="#lineage" class="font-label text-label-lg text-on-surface py-gutter-xs">Credentials &amp; Lineage</a>
+      <a href="#remedies" class="font-label text-label-lg text-on-surface py-gutter-xs">Kabach, Bracelets &amp; Gems</a>
+      <a href="#youtube" class="font-label text-label-lg text-on-surface py-gutter-xs">YouTube Readings</a>
+      <a href="#chambers" class="font-label text-label-lg text-on-surface py-gutter-xs">Chinsurah &amp; Hind Motor</a>
+    </nav>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- Mobile Hero -->
+    <section class="px-gutter-md py-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="hero-reveal bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-sm flex flex-col gap-gutter-sm">
+        <div class="overflow-hidden rounded">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsTGy7LmhL1zqOP38mTk44EFTyAi6-0krF89cAb_lgzq5rsn0cQtBnrogQ2-UxAjJaJxJTM25gS4BxzCxWfPP6Y7BrzGHPZ5E4j9x07eqAcU61MFWm4erg6bp5oz8kDoHW9ekL1gJ3JPCeCtgPfA-g3O2jJ5FfCehPYWE37IG6TvU6epqFrlnOiBi9LYaTmdLWbDO3AnRBX-8Yohhc28HINFjYUGq9Pdh8nuMsQoDYvVY92qxmXPwPnV4" alt="Astrologer Anjan — Jyotish Ratna and Jyotirvid" class="w-full h-72 object-cover object-top transition-transform duration-surface-enter ease-surface-enter hover:scale-[1.02]" data-stitch-original-src="3db256dd87cec2dc===../../uploads/img_20261202_103405-68061a.png">
+        </div>
+        <div class="px-gutter-xs pb-gutter-xs flex items-center justify-between gap-gutter-sm">
+          <div>
+            <p class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Anjan</p>
+            <p class="font-body text-body-md text-secondary" data-design-text-token="body-md">Gayetri Ashram Shantikunj Haridwar</p>
+          </div>
+          <a href="https://youtube.com/@astrologywithanjan?si=8FRugqX8awS5j847" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-on-surface">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">play_circle</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">YouTube</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-xs">
+        <!-- COMPONENT: badge-status -->
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-secondary">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Jyotish Ratna</span>
+        </span>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-secondary">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Jyotirvid</span>
+        </span>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant text-secondary">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">B.Sc (Calcutta Univ.)</span>
+        </span>
+      </div>
+
+      <!-- COMPONENT: typography-display (mobile token) -->
+      <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Clarity Through Classical Vedic Astrology</h1>
+
+      <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Authentic Kundali analysis and spiritual remedies rooted in Gayetri Ashram Shantikunj Haridwar—serving Chinsurah, Hind Motor, and online seekers.</p>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <!-- COMPONENT: button-with-icon -->
+        <a href="https://wa.me/918910444987" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">WhatsApp +91 89104 44987</span>
+        </a>
+
+        <!-- COMPONENT: button-secondary -->
+        <a href="#remedies" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-surface-container-lowest text-on-surface border border-outline-variant transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Browse Kabach, Bracelets &amp; Gems</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Lineage Section -->
+    <section id="lineage" class="bg-surface-container-low border-y border-outline-variant px-gutter-md py-gutter-xl flex flex-col gap-gutter-md" data-reveal>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">Credentials</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Scholarly &amp; Spiritual Lineage</h2>
+      </div>
+
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+        <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Jyotish Ratna &amp; Jyotirvid</h3>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Classical mastery in Vedic horoscopy, planetary transits, and remedial guidance.</p>
+      </article>
+
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+        <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">B.Sc (Calcutta University)</h3>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Analytical rigor paired with traditional astronomical calculation.</p>
+      </article>
+
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+        <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Gayetri Ashram Shantikunj Haridwar</h3>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Spiritually attached to Haridwar ashram traditions for authentic consecration.</p>
+      </article>
+    </section>
+
+    <!-- Sacred Remedies Section -->
+    <section id="remedies" class="px-gutter-md py-gutter-xl flex flex-col gap-gutter-lg" data-reveal>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">Sacred Offerings</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Authentic Vedic Remedies</h2>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <!-- Kabach -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBf228NKBqWb8Ahm1dari2JYMprIrBnB_w6Z1txwaWcKBca-SKBmYkRxrdXd8-tkpZEcYrAwxjOZYcQyM64B6w6rEzxp1KWfHhosLmKj2UELtlEk-JBKOMFy2LjbPg5XF-1qXPyHhmH2L6sIEDzM11vpX6EePxvXOeDeI1NC4FLky5cH74aRrx-RA2BSbyXHWXb_aZz5fTOe5vtU9Ub-OodUfZd8qhJWPky-pcxPgJqxfj_dQ7IIi02" alt="Consecrated Vedic Kabach" class="w-full h-44 object-cover rounded" data-stitch-original-src="41187558813b2466===../../images/product_kabach.jpg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Protective Talisman</span>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Siddha Kabach</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Custom-prepared Navagraha Kabach consecrated with Vedic mantras.</p>
+          </div>
+          <footer class="pt-gutter-sm border-t border-outline-variant">
+            <a href="../siddha-kabach/SiddhaKabach.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary">
+              <span data-design-text-token="label-lg">Explore Siddha Kabach</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Bracelet -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmdlk1tVadfOBgAnmjuaLTv_jHA1Bp5OiCnWTPYawEOljcUy_tk8JvUocT81A4ayfDcvBXCSM8v1CTwfrosFdsuhNl6d5kwHHglXdR7AVc83RXqv_oiMtmj-7YpIMg6R4no88PqVfbx3R7K4ZJntrmFIeug-2tcyXtwNV_V7BHCQB9bjutdGFfIbvJ6uU2IAtMEbXX1IoK1eUcDPlG-yR5hO5fv6Nanh9II3T_UtO0ip1LO8u449cBRA" alt="Spiritual Rudraksha and Crystal Bracelet" class="w-full h-44 object-cover rounded" data-stitch-original-src="0df2692d23b94656===../../images/product_bracelet.jpg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Daily Energy</span>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Spiritual Bracelets</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Rudraksha, Pyrite, and natural crystal bracelets energized for clarity and balance.</p>
+          </div>
+          <footer class="pt-gutter-sm border-t border-outline-variant">
+            <a href="../spiritual-bracelets/SpiritualBracelets.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary">
+              <span data-design-text-token="label-lg">Explore Bracelets</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Gems -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrChjxIWaOTTykjDzsuHRnLtCow5mCbflaxjs6zBZ3vxkjqo2HK97G3bNYNMMSGo5OuJ1Gfpx3gg7QJjEuaG0srNiw5ZQXbI9FqTlMJnVPE84hl_mPm8lHfCmYyQl33RII-Q8jhDkDoS7N36W6LydgztPJDBWNyPuZ7dNPlF_1bkWk3qcbme788mj1EbHdOezV4dgZ6MCy9sJ0IJ9qiSmBLWiuKjqyehVopUP4_YwJDQOa6H1iH8" alt="Certified Vedic Astrological Gems" class="w-full h-44 object-cover rounded" data-stitch-original-src="c5344ca3d0f242d7===../../images/product_gems.jpg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Planetary Ratna</span>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Certified Gems</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Lab-certified Pukhraj, Neelam, Moonga, and Panna matched to your birth chart.</p>
+          </div>
+          <footer class="pt-gutter-sm border-t border-outline-variant">
+            <a href="../certified-gems/CertifiedGems.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary">
+              <span data-design-text-token="label-lg">Explore Certified Gems</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- YouTube Channel Section -->
+    <section id="youtube" class="bg-surface-container-low border-y border-outline-variant px-gutter-md py-gutter-xl flex flex-col gap-gutter-md" data-reveal>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">Video Teachings</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Astrology with Anjan on YouTube</h2>
+      </div>
+
+      <a href="https://youtube.com/@astrologywithanjan?si=8FRugqX8awS5j847" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCzrQHtoPMwZRQDa2r77cwFfRLpdG_jWt-9rQvDTOHXGvag9dSs4yvQYQJ3rXGAXSq6PmBsCdxIPqpPfzemvwC_F6VO4NYi4RFP8USPCs7tUK_ReSpN8GUz5QnSL8zfFlz9oihV7LWr0O7Skm3KuNbPQEbzPqiDpA2s-84YnL-HHwCPfdWWUCi6hzAUWd0WVbxUEhrSAe58T6N8P2RJ6k-rzMYUu2ZK_XN0yH0mOU_nJGhC-ZcwPlQFyAxQ0Q" alt="Kundali Reading &amp; Planetary Transits" class="w-full h-40 object-cover rounded" data-stitch-original-src="522a6701f0ca30e3===../../images/yt_kundali_reading.jpg">
+        <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Saturn &amp; Jupiter Transits in Your Chart</h3>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Watch planetary readings and practical remedies on our channel.</p>
+      </a>
+
+      <a href="https://youtube.com/@astrologywithanjan?si=8FRugqX8awS5j847" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-surface-container-lowest text-on-surface border border-outline-variant">
+        <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">play_circle</span>
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Open YouTube Channel</span>
+      </a>
+    </section>
+
+    <!-- Chambers & Contact -->
+    <section id="chambers" class="px-gutter-md py-gutter-xl flex flex-col gap-gutter-md" data-reveal>
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-secondary uppercase" data-design-text-token="label-sm">Visit or Call</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Chambers &amp; Contact</h2>
+      </div>
+
+      <article class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">location_on</span>
+        <div>
+          <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Chinsurah Chamber</h3>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Chinsurah, Hooghly — Prior appointment required.</p>
+        </div>
+      </article>
+
+      <article class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">location_on</span>
+        <div>
+          <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Hind Motor Chamber</h3>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Hind Motor, Hooghly — In-person consultations &amp; remedies.</p>
+        </div>
+      </article>
+
+      <a href="tel:+918910444987" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+        <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">+91 89104 44987</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="bg-surface-container-low border-t border-outline-variant px-gutter-md py-gutter-lg flex flex-col gap-gutter-xs">
+    <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Astrology with Anjan</span>
+    <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Jyotish Ratna • Jyotirvid • B.Sc (Calcutta University) • Chinsurah &amp; Hind Motor</p>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-toggle');
+      var nav = document.getElementById('mobile-nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var isHidden = nav.classList.contains('hidden');
+        nav.classList.toggle('hidden');
+        btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+      });
+      var revealEls = document.querySelectorAll('[data-reveal]');
+      if (revealEls.length && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('motion-ready');
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -16px 0px' });
+        revealEls.forEach(function (el) { observer.observe(el); });
+      }
+    })();
+  </script>
+
+
+</body></html>
