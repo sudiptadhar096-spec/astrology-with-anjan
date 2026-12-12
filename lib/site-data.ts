@@ -1,5 +1,5 @@
 import type { StaticImageData } from 'next/image';
-import portraitFallback from '@/src/assets/images/anjan_astrologer_portrait_1797082233633.jpg';
+import portraitFallback from '@/src/assets/images/anjan_astrologer_portrait_1797082233633.jpg.png';
 import braceletFallback from '@/src/assets/images/spiritual_bracelets_collection_1797082233394.jpg';
 import gemsFallback from '@/src/assets/images/certified_gems_navaratna_1797082234908.jpg';
 import ytKundaliFallback from '@/src/assets/images/youtube_kundali_reading_1797082235380.jpg';
